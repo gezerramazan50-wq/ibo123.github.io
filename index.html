@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Anasayfa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MENÜ -->
+<nav>
+    <a href="index.html">Anasayfa</a>
+    <a href="contact.html">İletişim</a>
+</nav>
+
+<!-- BAŞLIK -->
+<h1>Hoş Geldin</h1>
+<p>Bu benim ilk web sitem.</p>
+
+<!-- RESİM -->
+<img src="resim.png" alt="Resim">
+
+<!-- BUTON -->
+<button onclick="mesajGoster()">Tıkla</button>
+
+<!-- TIKLANINCA ÇIKAN YAZI -->
+<p id="mesaj"></p>
+
+<!-- JAVASCRIPT -->
+<script>
+function mesajGoster() {
+    document.getElementById("mesaj").innerText = "Ayazın hatrına";
+}
+</script>
+
+</body>
+</html>
